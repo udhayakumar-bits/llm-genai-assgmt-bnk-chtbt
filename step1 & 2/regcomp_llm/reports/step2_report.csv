@@ -1,0 +1,7 @@
+Metric,Value
+Total token count,"1,519,837"
+Average document length (tokens),"28,145"
+Total packed sequences,"1,483"
+  of which train / eval,"1,404 / 79"
+Sequence length (SEQ_LEN),"1,024"
+Tokens dropped (last partial block),"1,245 (0.08%)"

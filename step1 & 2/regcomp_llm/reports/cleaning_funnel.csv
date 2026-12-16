@@ -1,0 +1,6 @@
+step,documents,words,docs_removed,docs_removed_%,words_removed,words_removed_%
+PDFs collected,61,1088419,0,0.0,0,0.0
+After extraction (+ normalisation),61,1078854,0,0.0,9565,0.9
+After length filter,61,1078854,0,0.0,0,0.0
+After deduplication,54,996318,7,11.5,82536,7.7
+After language filter (FINAL),54,996318,0,0.0,0,0.0

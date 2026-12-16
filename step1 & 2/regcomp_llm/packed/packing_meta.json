@@ -1,0 +1,48 @@
+{
+  "model_name": "Qwen/Qwen2.5-1.5B",
+  "seq_len": 1024,
+  "bos_id": 151643,
+  "eos_id": 151643,
+  "bos_source": "model config bos_token_id",
+  "seed": 42,
+  "eval_fraction": 0.1,
+  "eval_doc_ids": [
+    "bis__d424-hlsummary",
+    "rbi__150MD",
+    "rbi__156MD",
+    "rbi__164MD",
+    "rbi__166MD"
+  ],
+  "summary": [
+    {
+      "split": "train",
+      "documents": 49,
+      "total_tokens": 1438352,
+      "avg_doc_tokens": 29354.1,
+      "packed_sequences": 1404,
+      "tokens_in_sequences": 1437696,
+      "tokens_dropped": 656,
+      "dropped_%": 0.05
+    },
+    {
+      "split": "eval",
+      "documents": 5,
+      "total_tokens": 81485,
+      "avg_doc_tokens": 16297.0,
+      "packed_sequences": 79,
+      "tokens_in_sequences": 80896,
+      "tokens_dropped": 589,
+      "dropped_%": 0.72
+    },
+    {
+      "split": "TOTAL",
+      "documents": 54,
+      "total_tokens": 1519837,
+      "avg_doc_tokens": 28145.1,
+      "packed_sequences": 1483,
+      "tokens_in_sequences": 1518592,
+      "tokens_dropped": 1245,
+      "dropped_%": 0.08
+    }
+  ]
+}

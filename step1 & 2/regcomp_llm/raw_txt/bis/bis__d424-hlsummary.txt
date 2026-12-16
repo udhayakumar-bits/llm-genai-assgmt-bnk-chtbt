@@ -1,0 +1,591 @@
+Basel Committee
+on Banking Supervision
+
+
+
+
+
+High-level summary of
+Basel III reforms
+
+
+
+
+
+December 2017This publication is available on the BIS website (www.bis.org).
+
+
+
+©  Bank for International Settlements 2017. All rights reserved. Brief excerpts may be reproduced or
+     translated provided the source is stated.
+
+
+
+ISBN 978-92-9259-118-2 (online)Contents
+
+Standardised approach for credit risk ....................................................................................................................................... 2
+
+Internal ratings-based approaches for credit risk ................................................................................................................. 5
+       Removing the use of the advanced IRB approach for certain asset classes ............................................ 5
+         Specification of input floors ........................................................................................................................................ 5
+         Additional enhancements ............................................................................................................................................ 6
+
+CVA risk framework ........................................................................................................................................................................... 7
+
+Operational risk framework ........................................................................................................................................................... 8
+
+Leverage ratio framework ............................................................................................................................................................... 9
+         Buffer for global systemically important banks ................................................................................................... 9
+        Refinements to the leverage ratio exposure measure ...................................................................................... 9
+
+Output floor ...................................................................................................................................................................................... 11
+
+Transitional arrangements ........................................................................................................................................................... 12
+
+
+
+
+
+High-level summary of Basel III reforms                                                                                                                                                                                     iiiThis note summarises the main features of the finalised Basel III reforms. The standards text, which provides
+the  full  details of the  reforms,  is published  separately and  is  available on the BIS website  at
+www.bis.org/bcbs/publ/d424.htm.
+       The Basel III framework is a central element of the Basel Committee’s response to the global
+financial crisis. It addresses a number of shortcomings in the pre-crisis regulatory framework and provides
+a foundation for a resilient banking system that will help avoid the build-up of systemic vulnerabilities.
+The framework will allow the banking system to support the real economy through the economic cycle.
+       The initial phase of Basel III reforms focused on strengthening the following components of the
+regulatory framework:
+•       improving the quality of bank regulatory capital by placing a greater focus on going-concern
+         loss-absorbing capital in the form of Common Equity Tier 1 (CET1) capital;
+•        increasing the level of capital requirements to ensure that banks are sufficiently resilient to
+        withstand losses in times of stress;
+•       enhancing risk capture by revising areas of the risk-weighted capital framework that proved to
+       be acutely miscalibrated, including the global standards for market risk, counterparty credit risk
+       and securitisation;
+•       adding macroprudential elements to the regulatory framework, by: (i) introducing capital buffers
+         that are built up in good times and can be drawn down in times of stress to limit procyclicality;
+               (ii) establishing a large exposures regime that mitigates systemic risks arising from interlinkages
+         across financial institutions and concentrated exposures; and (iii) putting in place a capital buffer
+         to address the externalities created by systemically important banks;
+•        specifying a minimum leverage ratio requirement to constrain excess leverage in the banking
+        system and complement the risk-weighted capital requirements; and
+•        introducing an international framework for mitigating excessive liquidity risk and maturity
+         transformation, through the Liquidity Coverage Ratio and Net Stable Funding Ratio.
+       The Committee’s now finalised Basel III reforms complement these improvements to the global
+regulatory framework. The revisions seek to restore credibility in the calculation of risk-weighted assets
+(RWAs) and improve the comparability of banks’ capital ratios by:
+•       enhancing the robustness and risk sensitivity of the standardised approaches for credit risk, credit
+         valuation adjustment (CVA) risk and operational risk;
+•        constraining the use of the internal model approaches, by placing limits on certain inputs used
+         to calculate capital requirements under the internal ratings-based (IRB) approach for credit risk
+       and by removing the use of the internal model approaches for CVA risk and for operational risk;
+•        introducing a leverage ratio buffer to further limit the leverage of global systemically important
+        banks (G-SIBs); and
+•        replacing the existing Basel II output floor with a more robust risk-sensitive floor based on the
+        Committee’s revised Basel III standardised approaches.
+
+
+
+
+
+High-level summary of Basel III reforms                                                                                 1Standardised approach for credit risk
+
+Credit risk accounts for the bulk of most banks’ risk-taking activities and hence their regulatory capital
+requirements. The standardised approach is used by the majority of banks around the world, including in
+non-Basel Committee jurisdictions.
+       The Committee’s revisions to the standardised approach for credit risk enhance the regulatory
+framework by:
+•       improving its granularity and risk sensitivity. For example, the Basel  II standardised approach
+         assigns a flat risk weight to all residential mortgages. In the revised standardised approach
+       mortgage risk weights depend on the loan-to-value (LTV) ratio of the mortgage;
+•       reducing mechanistic reliance on credit ratings, by requiring banks to conduct sufficient due
+         diligence, and by developing a sufficiently granular non-ratings-based approach for jurisdictions
+         that cannot or do not wish to rely on external credit ratings; and
+•        as a result, providing the foundation for a revised output floor to internally modelled capital
+        requirements  (to  replace  the  existing  Basel   I  floor) and  related  disclosure  to enhance
+         comparability across banks and restore a level playing field.
+       The revisions to the standardised approach for credit risk, relative to the existing standardised
+approach, are outlined in Table 1. In summary, the key revisions are as follows:
+•     A more granular approach has been developed for unrated exposures to banks and corporates,
+       and for rated exposures in jurisdictions where the use of credit ratings is permitted.
+•       For exposures to banks, some of the risk weights for rated exposures have been recalibrated. In
+         addition, the risk-weighted treatment for unrated exposures is more granular than the existing
+           flat risk weight. A standalone treatment for covered bonds has also been introduced.
+•       For exposures to corporates, a more granular look-up table has been developed. A specific risk
+        weight applies to exposures to small and medium-sized enterprises (SMEs). In addition, the
+         revised standardised approach includes a standalone treatment for exposures to project finance,
+         object finance and commodities finance.
+•       For residential real estate exposures, more risk-sensitive approaches have been developed,
+       whereby risk weights vary based on the LTV ratio of the mortgage (instead of the existing single
+           risk weight) and in ways that better reflect differences in market structures.
+•       For retail exposures, a more granular treatment applies, which distinguishes between different
+        types of retail exposures. For example, the regulatory retail portfolio distinguishes between
+         revolving facilities (where credit is typically drawn upon) and transactors (where the facility is used
+         to facilitate transactions rather than a source of credit).
+•       For commercial real estate exposures, approaches have been developed that are more risk-
+          sensitive than the flat risk weight which generally applies.
+•       For subordinated debt and equity exposures, a more granular risk weight treatment applies
+          (relative to the current flat risk weight).
+•       For off-balance sheet items, the credit conversion factors (CCFs), which are used to determine the
+       amount of an exposure to be risk-weighted, have been made more risk-sensitive, including the
+         introduction of positive CCFs for unconditionally cancellable commitments (UCCs).
+
+
+
+
+
+2                                                                                                 High-level summary of Basel III reformsOverview of revised standardised approach to credit risk                                                 Table 1
+
+Exposures to banks
+Risk weights in jurisdictions where the ratings approach is permitted
+External rating                   AAA to AA–  A+ to A–  BBB+ to BBB–   BB+ to B–    Below B–        Unrated
+Risk weight                           20%       30%        50%         100%       150%      As for SCRA below
+Short-term exposures
+Risk weight                           20%       20%        20%         50%        150%      As for SCRA below
+
+Risk weights where the ratings approach is not permitted and for unrated exposures
+Standardised Credit Risk Assessment Approach (SCRA)            Grade A              Grade B              Grade C
+grades
+Risk weight                                                 40%1                75%                150%
+Short-term exposures                                     20%                50%                150%
+Exposures to covered bonds
+
+Risk weights for rated covered bonds
+External issue-specific rating                       AAA to AA–     A+ to BBB–      BB+ to B–       Below B–
+Risk weight                                          10%            20%           50%           100%
+
+Risk weights for unrated covered bonds
+Risk weight of issuing bank                         20%      30%    40%   50%   75%   100%     150%
+Risk weight                                        10%      15%    20%    25%   35%    50%      100%
+Exposures to general corporates
+
+Risk weights in jurisdictions where the ratings approach is permitted
+External rating of            AAA to AA–       A+ to A–     BBB+ to    BB+ to BB–   Below BB–        Unrated
+counterparty                                                BBB–
+Risk weight                     20%            50%        75%        100%        150%         100% or
+                                                                                       85% if corporate
+                                                                                         SME
+
+Risk weights where rating approach is not permitted
+SCRA grades                                                 Investment grade                            All other
+General corporate (non-SME)                                   65%                          100%
+SME general corporate                                                       85%
+Exposures to project finance, object finance and commodities finance
+Exposure (excluding real estate)                         Project finance                      Object and commodity finance
+Issue-specific ratings available and
+                                                     Same as for general corporate (see above)
+permitted
+                                       130% pre-operational phase
+Rating not available or not permitted              100% operational phase                         100%
+                                   80% operational phase (high quality)
+
+
+
+
+
+      1   A risk weight of 30% may be applied if the exposure to the bank satisfies all of the criteria for Grade A classification and in
+          addition the counterparty bank has (i) a CET1 ratio of 14% or above; and (ii) a Tier 1 leverage ratio of 5% or above.
+
+
+
+     High-level summary of Basel III reforms                                                                                 3 Retail exposures excluding real estate
+                       Regulatory retail               Regulatory retail (revolving)                   Other retail
+                        (non-revolving)                                                   Transactors               Revolvers
+  Risk weight              75%                45%                 75%                   100%
+ Residential real estate exposures
+ LTV bands              Below      50% to   60% to   70% to  80% to  90% to   above       Criteria not met
+                    50%        60%    70%     80%    90%    100%    100%
+ General RRE
+ Whole loan
+                     20%        25%         30%         40%     50%     70%    RW of counterparty
+ approach RW
+ Loan-splitting
+                        20%                   RW of counterparty              RW of counterparty
+ approach2 RW
+ Income-producing residential real estate (IPRRE)
+ Whole loan
+                     30%        35%         45%         60%     75%     105%          150%
+ approach RW
+ Commercial real estate (CRE) exposures
+ General CRE
+
+ Whole loan                      LTV ≤ 60%                         LTV > 60%                         Criteria not met
+ approach              Min (60%, RW of counterparty)         RW of counterparty         RW of counterparty
+
+ Loan-splitting                 LTV ≤ 55%                         LTV > 55%                            Criteria not met
+ approach2           Min (60%, RW of counterparty)         RW of counterparty           RW of counterparty
+ Income-producing commercial real estate (IPCRE)
+ Whole loan                LTV ≤ 60%           60% < LTV ≤ 80%          LTV > 80%                Criteria not met
+ approach
+                        70%                  90%                110%                150%
+ Land acquisition, development and construction (ADC) exposures
+ Loan to
+                                                        150%
+ company/SPV
+ Residential ADC
+                                                        100%
+ loan
+ Subordinated debt and equity (excluding amounts deducted)
+                    Subordinated debt and    Equity exposures to certain  “Speculative unlisted equity”   All other equity
+                       capital other than equities     legislated programmes                                   exposures
+  Risk weight                150%                   100%                   400%                250%
+ Credit conversion factors for off-balance sheet exposures
+                                                                   ST self-liquidating          Direct credit
+                                                  NIFs and RUFs, and                            Commitments,                               trade letters of credit    substitutes and other                  UCCs                           certain transaction-
+                                except UCCs                                      arising from the         off balance sheet                                                    related contingent items                                                             movement of goods         exposures
+ CCF              10%        40%              50%                 20%                100%
+
+
+
+
+
+2    Under the loan-splitting approach, a supervisory specified risk weight is applied to the portion of the exposure that is below
+    55% of the property value and the risk weight of the counterparty is applied to the remainder of the exposure. In cases where
+     the criteria are not met, the risk weight of the counterparty is applied to the entire exposure.
+
+
+
+4                                                                                                 High-level summary of Basel III reformsInternal ratings-based approaches for credit risk
+
+As noted above, the financial crisis highlighted a number of shortcomings related to the use of internally
+modelled approaches  for  regulatory  capital,  including the IRB approaches  to  credit  risk. These
+shortcomings include the excessive complexity of the IRB approaches, the lack of comparability in banks’
+internally modelled IRB capital requirements and the lack of robustness in modelling certain asset classes.
+       To address these shortcomings, the Committee has made the following revisions to the IRB
+approaches: (i) removed the option to use the advanced IRB (A-IRB) approach for certain asset classes; (ii)
+adopted “input” floors (for metrics such as probabilities of default (PD) and loss-given-default (LGD)) to
+ensure a minimum level of conservativism in model parameters for asset classes where the IRB approaches
+remain available; and (iii) provided greater specification of parameter estimation practices to reduce RWA
+variability.
+
+Removing the use of the advanced IRB approach for certain asset classes
+The revised IRB framework removes the use of the A-IRB approach – which allows banks to estimate the
+PD, LGD, exposure at default (EAD) and maturity of an exposure – for asset classes that cannot be modelled
+in a robust and prudent manner. These include exposures to large and mid-sized corporates, and
+exposures to banks and other financial institutions. As a result, banks with supervisory approval will use
+the foundation IRB (F-IRB) approach, which removes the two important sources of RWA variability as it
+applies fixed values to the LGD and EAD parameters. In addition, all IRB approaches are being removed
+for exposures to equities, which are typically a small component of the credit risk of banks.
+        Table 2 outlines the revised scope of approaches available under Basel III for certain asset classes
+relative to the Basel II framework.
+
+ Revised scope of IRB approaches for asset classes                                           Table 2
+
+          Portfolio/exposure           Basel II: available approaches    Basel III: available approaches
+
+ Large and mid-sized corporates       A-IRB, F-IRB, SA                 F-IRB, SA
+ (consolidated revenues > €500m)
+ Banks and other financial             A-IRB, F-IRB, SA                 F-IRB, SA
+ institutions
+ Equities                             Various IRB approaches       SA
+ Specialised lending3                  A-IRB, F-IRB, slotting, SA        A-IRB, F-IRB, slotting, SA
+
+
+Specification of input floors
+The revised IRB framework also introduces minimum “floor” values for bank-estimated IRB parameters
+that are used as inputs to the calculation of RWA. These include PD floors for both the F-IRB and A-IRB
+approaches, and LGD and EAD floors for the A-IRB approach. In some cases, these floors consist of
+
+
+
+3    With respect to specialised lending, banks would be permitted to continue using the advanced and foundation IRB approaches.
+     The Committee will review the slotting approach for specialised lending in due course.
+
+
+
+
+
+High-level summary of Basel III reforms                                                                                 5recalibrated values of the existing Basel II floors. In other cases, the floors represent new constraints for
+banks’ IRB models. Table 3 summarises the set of input floors in the revised IRB framework.
+
+ Minimum parameter values in the revised IRB framework4                                  Table 3
+
+                         Probability            Loss-given-default (LGD)
+                                                                           Exposure at default
+                         of default
+                                   Unsecured            Secured                 (EAD)                           (PD)
+ Corporate              5 bp        25%      Varying by collateral type:
+                                                     •  0% financial
+                                                     •  10% receivables
+                                                             EAD subject to a                                                     •  10% commercial or
+                                                                                            floor that is the                                                                residential real estate
+                                                             sum of (i) the on-                                                     •  15% other physical
+                                                                               balance sheet
+ Retail classes:                                                                                 exposures; and (ii)
+   Mortgages            5 bp        N/A             5%           50% of the off-
+                                                                               balance sheet   QRRE
+                        5 bp        50%             N/A                                                                          exposure using the    transactors
+                       10 bp        50%             N/A               applicable Credit   QRRE revolvers
+                                                                            Conversion Factor
+   Other retail           5 bp        30%      Varying by collateral type:                                                                                    (CCF) in the
+                                                     •  0% financial               standardised
+                                                     •  10% receivables            approach
+                                                     •  10% commercial or
+                                                                residential real estate
+                                                     •  15% other physical
+
+Additional enhancements
+The Committee agreed on various additional enhancements to the IRB approaches to further reduce
+unwarranted RWA variability, including providing greater specification of the practices that banks may use
+to estimate their model parameters. Adjustments were made to the supervisory specified parameters in
+the F-IRB approach, including: (i) for exposures secured by non-financial collateral, increasing the haircuts
+that apply to the collateral and reducing the LGD parameters; and (ii) for unsecured exposures, reducing
+the LGD parameter from 45% to 40% for exposures to non-financial corporates.
+        Given the enhancements to the IRB framework and the introduction of an aggregate output floor
+(discussed further below), the Committee has agreed to remove the 1.06 scaling factor that is currently
+applied to RWAs determined by the IRB approach to credit risk.
+
+
+
+
+
+4    The LGD and EAD floors are only applicable in A-IRB approaches. The EAD floors are for those exposures where EAD modelling
+       is still permitted. The LGD floors for secured exposures apply when the exposure is fully secured (ie the value of collateral after
+     the application of haircuts exceeds the value of the exposure). The LGD floor for a partially secured exposure is calculated as a
+     weighted average of the unsecured LGD floor for the unsecured portion and the secured LGD floor for the secured portion.
+
+
+
+6                                                                                                 High-level summary of Basel III reformsCVA risk framework
+
+The initial phase of Basel III reforms introduced a capital charge for potential mark-to-market losses of
+derivative instruments as a result of the deterioration in the creditworthiness of a counterparty. This risk –
+known as CVA risk – was a major source of losses for banks during the global financial crisis, exceeding
+losses arising from outright defaults in some instances.
+       The Committee has agreed to revise the CVA framework to:
+•       enhance its risk sensitivity: the current CVA framework does not cover an important driver of CVA
+            risk, namely the exposure component of CVA. This component is directly related to the price of
+        the transactions that are within the scope of application of the CVA risk capital charge. As these
+         prices are sensitive to variability in underlying market risk factors, the CVA also materially depends
+       on those factors. The revised CVA framework takes into account the exposure component of CVA
+           risk along with its associated hedges;
+•       strengthen its robustness: CVA is a complex risk, and is often more complex than the majority of
+        the positions in banks’ trading books. Accordingly, the Committee is of the view that such a risk
+        cannot be modelled by banks in a robust and prudent manner. The revised framework removes
+        the use of an internally modelled approach, and consists of: (i) a standardised approach; and (ii)
+        a basic approach. In addition, a bank with an aggregate notional amount of non-centrally cleared
+         derivatives less than or equal to €100 billion may calculate their CVA capital charge as a simple
+         multiplier of its counterparty credit risk charge.
+•       improve its consistency: CVA risk is a form of market risk as it is realised through a change in the
+        mark-to-market value of a bank’s exposures to  its derivative counterparties. As such, the
+        standardised and basic approaches of the revised CVA framework have been designed and
+         calibrated to be consistent with the approaches used in the revised market risk framework. In
+          particular, the standardised CVA approach, like the market risk approaches, is based on fair value
+          sensitivities to market risk factors and the basic approach is benchmarked to the standardised
+        approach.
+
+
+
+
+
+High-level summary of Basel III reforms                                                                                 7Operational risk framework
+
+The financial crisis highlighted two main shortcomings with the existing operational risk framework. First,
+capital requirements for operational risk proved insufficient to cover operational risk losses incurred by
+some banks. Second, the nature of these losses – covering events such as misconduct, and inadequate
+systems and controls – highlighted the difficulty associated with using internal models to estimate capital
+requirements for operational risk.
+       The Committee has streamlined the operational risk framework. The advanced measurement
+approaches (AMA) for calculating operational risk capital requirements (which are based on banks’ internal
+models) and the existing three standardised approaches are replaced with a single risk-sensitive
+standardised approach to be used by all banks.
+       The new standardised approach for operational risk determines a bank’s operational risk capital
+requirements based on two components: (i) a measure of a bank’s income; and (ii) a measure of a bank’s
+historical losses. Conceptually, it assumes: (i) that operational risk increases at an increasing rate with a
+bank’s income; and  (ii) banks which have experienced greater operational risk losses historically are
+assumed to be more likely to experience operational risk losses in the future.
+       The operational risk capital requirement can be summarised as follows:
+                                 Operational risk capital = BIC x ILM
+where:
+•        Business Indicator Component (BIC) = ∑(αi .BIi)
+•        BI (Business Indicator)  is the sum of three components: the interest, leases and dividends
+        component; the services component and the financial component
+•         αi is a set of marginal coefficients that are multiplied by the BI based on three buckets (i = 1, 2, 3
+        denotes the bucket), as given below:
+
+                     BI bucket          BI range         Marginal BI coefficients (αi)
+                    1           ≤€1 bn                     0.12
+                    2       €1 bn < BI ≤ €30 bn               0.15
+                    3           >€30 bn                     0.18
+
+
+•      ILM (the Internal Loss Multiplier) is a function of the BIC and the Loss Component (LC), where the
+          latter is equal to 15 times a bank’s average historical losses over the preceding 10 years. The ILM
+         increases as the ratio of (LC/BIC) increases, although at a decreasing rate.5
+        At national discretion, supervisors can elect to set ILM equal to one for  all banks in their
+jurisdiction. This means that capital requirements in such cases would be determined solely by the BIC.
+That is, capital requirements would not be related to a bank’s historical operational risk losses. However,
+to aid comparability, all banks would be required to disclose their historical operational risk losses, even
+in jurisdictions where the ILM is set to one.
+
+
+
+
+
+5     Specifically, ILM = ln [exp(1) -1 + (LC/BIC)0.8].
+
+
+
+8                                                                                                 High-level summary of Basel III reformsLeverage ratio framework
+
+Buffer for global systemically important banks
+The leverage ratio complements the risk-weighted capital requirements by providing a safeguard against
+unsustainable levels of leverage and by mitigating gaming and model risk across both internal models and
+standardised risk measurement approaches. To maintain the relative incentives provided by both capital
+constraints, the finalised Basel III reforms introduce a leverage ratio buffer for G-SIBs. Such an approach is
+consistent with the risk-weighted G-SIB buffer, which seeks to mitigate the externalities created by G-SIBs.
+       The leverage ratio G-SIB buffer must be met with Tier 1 capital and is set at 50% of a G-SIB’s risk-
+weighted higher-loss absorbency requirements. For example, a G-SIB subject to a 2% risk-weighted
+higher-loss absorbency requirement would be subject to a 1% leverage ratio buffer requirement.
+       The leverage ratio buffer takes the form of a capital buffer akin to the capital buffers in the risk-
+weighted framework. As such, the leverage ratio buffer will be divided into five ranges. As is the case with
+the risk-weighted framework, capital distribution constraints will be imposed on a G-SIB that does not
+meet its leverage ratio buffer requirement.
+       The distribution constraints imposed on a G-SIB will depend on its CET1 risk-weighted ratio and
+Tier 1 leverage ratio. A G-SIB that meets:  (i) its CET1 risk-weighted requirements (defined as a 4.5%
+minimum requirement, a 2.5%  capital conservation buffer and the G-SIB higher loss-absorbency
+requirement) and;  (ii) its Tier 1 leverage ratio requirement (defined as a 3% leverage ratio minimum
+requirement and the G-SIB leverage ratio buffer) will not be subject to distribution constraints. A G-SIB
+that does not meet one of these requirements will be subject to the associated minimum capital
+conservation requirement (expressed as a percentage of earnings). A G-SIB that does not meet both
+requirements will be subject to the higher of the two associated conservation requirements.
+       As an example, the table below shows the minimum capital conservation standards for the CET1
+risk-weighted requirements and Tier 1 leverage ratio requirements of a G-SIB in the first bucket of the
+higher loss-absorbency requirements (ie where a 1% risk-weighted G-SIB capital buffer applies).
+
+ Capital conservation ratios for a G-SIB subject to a 1% risk-weighted buffer and
+ 0.5% leverage ratio buffer                                                                      Table 4
+
+                                           Minimum capital conservation ratios
+ CET1 risk-weighted ratio       Tier 1 leverage ratio          (expressed as a percentage of
+                                                                       earnings)
+        4.5–5.375%                 3–3.125%                      100%
+     > 5.375–6.25%          > 3.125–3.25%                    80%
+     > 6.25–7.125%          > 3.25–3.375%                    60%
+      > 7.125–8%           > 3.375–3.50%                    40%
+       > 8.0%                   >3.50%                     0%
+
+
+Refinements to the leverage ratio exposure measure
+In addition to the introduction of the G-SIB buffer, the Committee has agreed to make various refinements
+to the definition of the leverage ratio exposure measure. These refinements include modifying the way in
+which derivatives are reflected in the exposure measure and updating the treatment of off-balance sheet
+exposures to ensure consistency with their measurement in the standardised approach to credit risk.
+
+
+
+
+High-level summary of Basel III reforms                                                                                 9       The Committee has also agreed that jurisdictions may exercise national discretion in periods of
+exceptional macroeconomic circumstances to exempt central bank reserves from the leverage ratio
+exposure measure on a temporary basis. Jurisdictions that exercise this discretion would be required to
+recalibrate the minimum leverage ratio requirement commensurately to offset the impact of excluding
+central bank reserves, and require their banks to disclose the impact of this exemption on their leverage
+ratios.
+       The Committee continues to monitor the impact of the Basel III leverage ratio’s treatment of
+client-cleared derivative transactions. It will review the impact of the leverage ratio on banks’ provision of
+clearing services and any consequent impact on the resilience of central counterparty clearing.
+
+
+
+
+
+10                                                                                               High-level summary of Basel III reformsOutput floor
+
+The Basel II framework introduced an output floor based on Basel I capital requirements. That floor was
+calibrated at 80% of the relevant Basel I capital requirements. Implementation of the Basel II floor has been
+inconsistent across countries, partly because of differing interpretations of the requirement and also
+because it is based on the Basel I standards, which many banks and jurisdictions no longer apply.
+       The Basel III reforms replace the existing Basel II floor with a floor based on the revised Basel III
+standardised approaches. Consistent with the original floor, the revised floor places a limit on the
+regulatory capital benefits that a bank using internal models can derive relative to the standardised
+approaches. In effect, the output floor provides a risk-based backstop that limits the extent to which banks
+can lower their capital requirements relative to the standardised approaches. This helps to maintain a level
+playing field between banks using internal models and those on the standardised approaches. It also
+supports the credibility of banks’ risk-weighted calculations, and improves comparability via the related
+disclosures.
+       Under the revised output floor, banks’ risk-weighted assets must be calculated as the higher of:
+(i) total risk-weighted assets calculated using the approaches that the bank has supervisory approval to
+use in accordance with the Basel capital framework (including both standardised and internal model-based
+approaches); and  (ii) 72.5% of the total risk-weighted assets calculated using only the standardised
+approaches.
+       The standardised approaches to be used when calculating the output floor are as follows:
+•        Credit risk: the standardised approach for credit risk outlined above. When calculating the degree
+         of credit risk mitigation, banks must use the carrying value when applying the simple approach
+         or the comprehensive approach with standard supervisory haircuts. This also includes failed
+         trades and non-delivery-versus-payment transactions as set out in Annex 3 of the Basel  II
+        framework (June 2006).
+•       Counterparty  credit  risk: to  calculate the exposure  for  derivatives, banks must use the
+        standardised approach for measuring counterparty credit risk (SA-CCR). The exposure amounts
+       must then be multiplied by the relevant borrower risk weight using the standardised approach
+          for credit risk to calculate RWA under the standardised approach for credit risk.
+•        Credit valuation adjustment  risk: the standardised approach for CVA (SA-CVA), the Basic
+       Approach (BA-CVA) or 100% of a bank’s counterparty credit risk capital requirement (depending
+       on which approach the bank is eligible for and uses for CVA risk).
+•        Securitisation framework: the external ratings-based approach (SEC-ERBA), the standardised
+        approach (SEC-SA) or a 1250% risk weight.
+•       Market risk: the standardised (or simplified standardised) approach of the revised market risk
+        framework. The SEC-ERBA, the SEC-SA or a 1250%  risk weight must also be used when
+        determining the default risk charge component for securitisations held in the trading book.
+•       Operational risk: the standardised approach for operational risk.
+
+
+        Banks  will also be required to disclose  their risk-weighted assets based on the revised
+standardised approaches. Details about these disclosure requirements will be set forth in a forthcoming
+consultation paper.
+
+
+
+
+
+High-level summary of Basel III reforms                                                                               11 Transitional arrangements
+
+ Table 5 summarises the implementation dates and transitional arrangements related to the standards
+ described above.
+
+Implementation dates of Basel III post-crisis reforms and transitional arrangement for
+phasing in the aggregate output floor                                                                 Table 5
+
+Revision                                       Implementation date
+Revised standardised approach for credit risk           •  1 January 2022
+Revised IRB framework                                •  1 January 2022
+
+Revised CVA framework                               •  1 January 2022
+
+Revised operational risk framework                    •  1 January 2022
+Revised market risk framework                         •  1 January 20226
+                                                      •  Existing exposure definition:7 1 January 2018
+Leverage ratio                                         •  Revised exposure definition: 1 January 2022
+                                                      •  G-SIB buffer: 1 January 2022
+                                                      •  1 January 2022: 50%
+                                                      •  1 January 2023: 55%
+                                                      •  1 January 2024: 60%
+Output floor
+                                                      •  1 January 2025: 65%
+                                                      •  1 January 2026: 70%
+                                                      •  1 January 2027: 72.5%
+
+
+           In addition, at national discretion, supervisors may cap the increase in a bank’s total RWAs that
+ results from the application of the output floor during its phase-in period. The transitional cap on the
+ increase in RWAs will be set at 25% of a bank’s RWAs before the application of the floor. Put differently, if
+ the supervisor uses this discretion, the bank’s RWAs will effectively be capped at 1.25 times the internally
+ calculated RWAs during that time. The cap would apply for the duration of the phase-in period of the
+ output floor (ie the cap would be removed on 1 January 2027).
+        More generally, a jurisdiction which does not implement some or all of the internal-modelled
+ approaches but instead only implements the standardised approaches  is compliant with the Basel
+ framework. More generally, jurisdictions may elect to implement more conservative requirements and/or
+ accelerated transitional arrangements, as the Basel framework constitutes minimum standards only.
+
+
+
+
+
+  6     This will constitute both the implementation and regulatory reporting date for the revised market risk framework published in
+       January 2016.
+
+  7    Based on the January 2014 definition of the leverage ratio exposure measure. Jurisdictions are free to apply the revised
+        definition of the exposure measure before 1 January 2022.
+
+
+
+  12                                                                                               High-level summary of Basel III reforms

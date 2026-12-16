@@ -1,0 +1,397 @@
+Annexure A: Amendments to IRDAI Cybersecurity Guidelines, 2023 and Security Controls
+
+      A. Guidelines
+
+S.N    Existing Guidelines               Revised Guidelines                Para/ Clause
+
+                                                                           No.
+
+ 1    Applicability- FRBs        a. As long as governance responsibilities outlined
+
+                                      in the specified committees are met at regional /  1.4 Applicability-
+
+    New Provision for          controlling / head office for complying with these FRBs
+
+      compliance by FRBs      guidelines, they may not constitute committees at
+
+                                the branch level.
+
+                                   b. W.r.t to compliance with the provisions of
+
+                                 guidelines or controls provided in the checklist
+
+                                   (annexure-III), FRBs shall ‘comply or explain’,
+
+                                 subject to a reasonably justifiable explanation, as
+
+                           a part of the supervisory process.
+
+ 2  ISRMC shall meet at     The  Information  Security  Risk  Management  1.5 (II)
+
+       least twice in a year.     Committee (ISRMC) shall meet at least on a  Governing
+
+                                  quarterly basis.                              Board
+
+3    Board of Directors         a. Provide sufficient budget for Information and  1.6 (1) Roles
+
+    New provisions          Cyber    security   keeping    in   view   the  and
+
+       (additional                current/emerging threat landscape and ensure  Responsibilities
+
+       responsibilities)            that   the  budget   is   proportional   to   the   - Board of
+
+                                  organization’s risk appetite.                        Directors
+
+                                   b.  Receive  the  status  of  non-conformities
+
+                             observed in the annual cyber security assurance
+
+                                  audit report and risk report.
+
+                                      c. Approve timelines for closure of gaps observed
+
+                          and ensure that gaps are closed within 12 months
+
+                                    of reporting.
+
+4     a. Briefing to the ISRMC   a. The CISO  shall not have  direct  reporting  1.6 (3) Roles
+
+                                   relationship with the Head of IT Function and shall  and       b. CISO shall review and
+                                not be given any business targets. The CISO  Responsibilities     approve      requested
+                                                                   – Chief      exceptions to information  should be adequately staffed with people having  Information
+
+       security          policies,  relevant technical expertise.                       Security Officer
+
+      standards         and                                             (CISO)                                   b. Briefing to the ISRMC and the Board.
+      procedures
+                                      c. Shall be Permanent  invitee to IT Steering
+
+                             Committee.
+
+     The above provisions are  d. The CISO shall review and comment on each
+
+      modified   and   new  of requested exceptions to information security
+
+       additional                   policies, standards and procedures.
+
+       responsibilities      are  e. The CISO  shall  develop and  implement
+
+      prescribed.              Scenario based Incident Response plans to deal
+
+                                 with Cyber crises, contingencies and disasters,
+
+                                 attacks on IT systems etc.
+
+                                                    f. The CISO shall be responsible for complying
+
+                                 with guidelines issued by Cert-In from time to
+
+                                  time.
+
+5   CTO shall be             Chief  Technology  Officer(CTO)  /Head  of  IT  1.6 (4) Roles
+
+      responsible for the        Function:                                 and
+
+      information security        a. CTO shall enable and support implementation  Responsibilities
+
+      related technology         of the security related technology and processes  – Chief
+
+      implementation of the      within  the  organization   in  consultation  or  Technology
+
+      organization.            agreement with CISO.                           Officer(CTO)
+
+                                   b. CTO shall ensure that information technology
+
+                          and processes are in line with the IS standards
+
+                                defined by the CISO.
+
+                                      c.  CTO   shall  ensure   that    all   identified
+
+                                     vulnerabilities through internal/external audits or
+
+                              Risk Assessment are remediated  in a  timely
+
+                            manner.
+
+                                                                                 1.6 (5) Roles
+                          The requirement of having a CITSO designation
+6    CITSO                                                        and
+                           has been removed. However, organizations to
+      Detailed Roles and                                                            Responsibilities
+                             ensure all functions envisaged to be done by the
+       Responsibilities                                                  – Chief IT                                  erstwhile CITSO are under the job definitions of  Security Officer
+
+                        CISO/CTO as may be applicable.               (CITSO)
+
+7     Chief Security Officer    The roles and responsibilities prescribed in the  1.6 (6) Roles
+
+     (CSO) / Admin / Head     guidelines  are  baseline governance  controls,  and
+
+      Administration           however, REs may adopt enhanced  controls  Responsibilities
+
+                           commensurate with their risk profile, size, and  –Chief Security
+
+      Detailed Roles and        complexity.                                          Officer (CSO) /
+
+       Responsibilities                                                 Admin / Head
+
+                                                                                   Administration
+
+8     Functional Head/          a. Ensure the implementation and adherence to  1.6 (12) Roles
+      Business Owner          cybersecurity    policies,    procedures,   and    and
+                                 guidelines by all team members.                   Responsibilities
+                                   b.  Collaborate  with  the  organization's  Chief  –    New provision
+                                Information Security Officer (CISO) to assess and                                                                                 Functional       (additional
+                             address specific cybersecurity risks associated
+                                                                      Head/ Business       responsibilities)                                 with the business unit/function.
+                                                                Owner
+                                      c. Report and escalate cybersecurity incidents
+                               promptly  to the designated incident response
+                             team.
+9    ISRMC shall provide       a. The ISRMC shall report the status of non-  1.6 (13) Roles
+
+      relevant periodic          conformities  observed  in  the  annual  cyber  and
+
+      assurances to the         security  assurance  audit  report  along  with  Responsibilities
+
+      Control Management      timelines for closure of gaps observed, to the  –Information
+
+     Committee (CMC)      RMC, which in turn will take to the Board serious  Security Risk
+
+                                 non-conformities, if any, observed.             Management
+
+                                                                      Committee                                   b. The Committee shall provide relevant periodic
+                                                                   (ISRMC)                             assurances to the Risk Management Committee
+
+                         (RMC) on a quarterly basis.
+
+10   New Provision             a. The Organization shall establish a IT Steering  1.6 (14) Roles
+
+                            Committee   with   representation   at   senior  and
+
+      IT Steering Committee   management   level  from  IT  and  Business  Responsibilities
+
+      (ITSC)                     functions.                                      –IT Steering
+
+                                   b. Assist the Board in developing the IT strategy  Committee
+
+                                      for the Organization in alignment with business  (ITSC)
+
+                             needs.                                      c.  Ensure  implementation  of  a  robust  IT
+
+                                  architecture meeting  statutory and  regulatory
+
+                              compliance.
+
+                                   d. Ensuring  all IT Related SLAs/SOWs are in
+                               alignment  with  regulatory  requirements  and
+                                  periodic review of SLA monitoring process.
+                                   e.   Ensure   effective   implementation  and
+                            governance of business continuity and disaster
+                               recovery frameworks.
+                                                    f.   Monitor   the   effectiveness   of   controls
+                                established to protect policyholder data within IT
+                              systems.
+                                    g. On Aspects of IT Procurements or projects,
+                               software  license  subscriptions, Saas  Service
+                                  subscriptions, tools procurement etc. which have
+                           a bearing on Information Security, the Committee
+                           needs to obtain the inputs from CISO function to
+                             ensure IT and IT Security are aligned on such
+                                 decisions.
+                                   h. Update RMC & CEO periodically on activities
+
+                                    of ITSC.
+
+                                                           i. The ITSC shall meet at least on a quarterly
+
+                                  basis. The Chief Technological Officer shall be
+
+                                the convener of ITSC.
+
+11    Control Management     The  requirement   of   Control  Management  1.6 (15) Roles
+
+     Committee (CMC)       Committee (CMC), a board level committee, is  and
+
+                           done away  with, however, Organizations are  Responsibilities
+
+      Detailed Roles and        required to ensure that all functions envisaged to  –Control
+
+       Responsibilities         be done by the erstwhile CMC are part of Risk  Management
+
+                         Management  Committee  (RMC)  terms   of  Committee
+
+                                 reference.                               (CMC)
+
+
+
+12   Roles and               Considering the importance of Cybersecurity in  1.6 (16) Roles
+
+       Responsibilities            rapidly changing technological landscape, one or  and
+
+                          more Independent External Expert (IEE) having  Responsibilities-
+    New Provision
+                                  substantial IT and/or Cybersecurity expertise in  Independent                           managing  or  guiding  IT/Cybersecurity  related  External Expert
+
+                                        initiatives or projects, shall be a part of RMC.      (IEE)
+
+
+13    Exceptions              Exceptions not exceeding three months shall be  1.9 (II)
+
+    New Provision           approved  by  the  Chief  Information  Security  Exceptions
+
+                                   Officer (CISO) of the organisation. Exceptions
+
+                             exceeding three months shall be approved by the
+
+                              Risk Management Committee (RMC). Further,
+
+                               exceptions exceeding one year shall be approved
+
+                            by the Board of Directors of the organisation.
+
+
+                                 Also,  it is required that any exception request
+
+                             exceeding  12  months  must  undergo  a
+
+                            reassessment and re-approval process.
+
+
+                                        All exceptions granted should formally document
+
+                                      risk associated with granting such exceptions.
+
+14   Compliance:               a. The Insurance Intermediary shall submit the  1.10
+
+     The Insurance          Annexure – III along with compliance thereto and  Compliance
+
+      Intermediary shall         the comments of the Audit Committee  / Risk
+
+      submit the Annexure –   Management Committee  / Board of Directors  /
+
+          III along with compliance  Principal Officer, as applicable, to the Insurer/s
+
+      thereto and the            annually, within 30 days of completion of Audit by
+
+     comments of the board   a Cert-In Empaneled Auditor or Audit firm as
+
+       to the Insurer/s annually.  prescribed under Annexure IV of the guidelines.
+
+
+    New Provision             b. Also, Regulated Entities must take appropriate
+
+                                  technical and organizational measures to comply
+
+                                 with  the  provisions  of  Digital Personal Data
+
+                                 Protection  Act  (DPDP)  and   rules  made
+
+                                thereunder.
+
+15    Security Domain          This  section   is  a  guidance  document  for  2.0 - Security
+
+                             Regulated Entities to frame their own policies,  Domain Policies
+
+      Detailed description of     specifying  appropriate and adequate  security
+
+       Policies                   controls along with the applicable standards. The                                   policies shall encompass each of the security
+
+                           domains provided and shall be a part of their
+
+                            approved Information and Cyber Security Policy.
+
+
+
+B. Auditors Report:
+
+ S.N           Existing                    Revised Controls             Control No and
+
+                                                                        Area
+
+ 1   New Control              Group companies’ infrastructure, networks,  32 - Security
+
+                             and databases are logically and/or physically  Continuous
+
+                                  segregated, and where a vendor provides  Monitoring &
+
+                                    services to group companies, IT personnel  Detection
+
+                                     with  cross-entity access  are  segregated,  (DE.CM):
+
+                                wherever possible
+
+ 2     Is   External   Black  box  Is  External  Grey/White  box  Penetration  96- Security
+
+       Penetration  Testing  (PT)  Testing (PT) conducted for all internet facing  Continuous
+
+      conducted  for  all  internet  information assets or systems at least once  Monitoring &
+
+       facing information assets or  in  6 months by a CERT-In empaneled  Detection
+
+      systems once in a 6 months  Auditor.                                 (DE.CM):
+
+ 3   New Control               Whether, in cases where PT is conducted in  97- Security
+
+                              a  test  environment due  to  unavoidable  Continuous
+
+                                  circumstances, the organization ensures that  Monitoring &
+
+                                   the   test   environment’s   version   and  Detection
+
+                                     configuration   resemble   the   production   (DE.CM):
+
+                                 environment for VAPT, and any deviations
+
+                                  are placed before the ISRMC for approval?
+
+ 4   New Control             Does the organization maintain an up-to-date  110- Asset
+
+                                    inventory  of   its  cryptographic  assets  to  Management
+
+                                ensure preparedness for transition to post-  (ID.AM)
+
+                              quantum cryptographic environments?
+
+ 5   New Control               Whether the Regulated Entity, through SLAs,  148 - Supply
+
+                                    requires    service    providers/outsourced  Chain Risk
+
+                                         entities  to obtain  prior  written permission  Management
+
+                                   before any further outsourcing               (ID.SC)6   New Control                    Is the Cloud Service Provider (CSP) MeitY  149 - Supply
+
+                             empaneled CSP and holds a valid STQC (or  Chain Risk
+
+                              any other equivalent agency appointed by  Management
+
+                             Government of India) audit status?           (ID.SC)
+
+7   New Control             Has the organization signed NDA with CSP  150-Supply
+
+                                  covering  all  aspects  relating  to  privacy,  Chain Risk
+
+                                        confidentiality,   security   and   business  Management
+
+                                     continuity?                                   (ID.SC)
+
+8   New Control             Does the organization contractually require  151- Supply
+
+                                      that the cloud service provider will completely  Chain Risk
+
+                                    eliminate any trace of data/ information in  Management
+
+                                     disks, backups, etc., at the termination of the  (ID.SC)
+
+                                   contract?
+
+9     Is   appropriate  hardware  Is  appropriate  immutable  backup  and  204- Information
+
+     backup available?             Failover/Resilient components available for  Protection
+
+                                             critical hardware?                         Processes and
+
+                                                                        Procedures
+
+                                                                                  (PR.IP):

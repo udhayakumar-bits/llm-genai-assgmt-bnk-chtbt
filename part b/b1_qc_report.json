@@ -1,0 +1,58 @@
+{
+  "dataset_rows": 50,
+  "train_rows": 40,
+  "eval_rows": 10,
+  "split_seed": 42,
+  "source_rows": {
+    "rbi": 23,
+    "bis": 10,
+    "irdai": 7,
+    "fatf": 5,
+    "sebi": 5
+  },
+  "question_types": {
+    "factual": 24,
+    "procedural": 14,
+    "comparative": 12
+  },
+  "prompt_pattern_counts": {
+    "direct_definition": 5,
+    "how_to": 7,
+    "distinction": 7,
+    "what_scope": 6,
+    "explain_process": 2,
+    "purpose": 7,
+    "steps": 4,
+    "compare": 6,
+    "who_applies": 1,
+    "when_applies": 3,
+    "why": 1,
+    "timeline": 1
+  },
+  "largest_pattern_share": 0.14,
+  "min_response_words": 30,
+  "max_response_words": 45,
+  "responses_below_30_words": 0,
+  "responses_over_3_sentences": 0,
+  "source_files_present": 18,
+  "source_pdf_pages_represented": 1299,
+  "spot_check_seed": 2026,
+  "spot_check_rows_1based": [
+    7,
+    8,
+    15,
+    21,
+    27,
+    29,
+    32,
+    33,
+    36,
+    37,
+    39,
+    40,
+    41,
+    42,
+    48
+  ],
+  "note": "AI-assisted source-grounded drafts; a seeded 15-row source spot check was completed. Student should review and revise the work in their own understanding before submission."
+}

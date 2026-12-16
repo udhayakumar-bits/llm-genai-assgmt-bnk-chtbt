@@ -1,0 +1,51 @@
+﻿row,split,source_file,source_regulator,question_type,prompt_pattern,response_word_count,response_sentence_count,source_exists,manual_source_review
+1,train,rbi__150MD.txt,rbi,factual,direct_definition,36,2,True,required before submission
+2,train,rbi__150MD.txt,rbi,procedural,how_to,42,2,True,required before submission
+3,eval,rbi__150MD.txt,rbi,comparative,distinction,30,2,True,required before submission
+4,train,rbi__151MD.txt,rbi,factual,what_scope,30,2,True,required before submission
+5,train,rbi__151MD.txt,rbi,procedural,explain_process,34,2,True,required before submission
+6,eval,rbi__154MD.txt,rbi,factual,purpose,32,2,True,required before submission
+7,train,rbi__154MD.txt,rbi,procedural,steps,38,2,True,required before submission
+8,train,rbi__154MD.txt,rbi,comparative,compare,34,2,True,required before submission
+9,train,rbi__155MD.txt,rbi,factual,direct_definition,41,2,True,required before submission
+10,train,rbi__155MD.txt,rbi,factual,distinction,36,2,True,required before submission
+11,train,rbi__155MD.txt,rbi,procedural,how_to,40,2,True,required before submission
+12,train,rbi__155MD.txt,rbi,factual,what_scope,33,2,True,required before submission
+13,train,rbi__108MDINTERNALOMBUDSMANCC05402F77BE4F229B59877F341386A4.txt,rbi,factual,purpose,33,2,True,required before submission
+14,train,rbi__108MDINTERNALOMBUDSMANCC05402F77BE4F229B59877F341386A4.txt,rbi,comparative,compare,34,2,True,required before submission
+15,eval,rbi__108MDINTERNALOMBUDSMANCC05402F77BE4F229B59877F341386A4.txt,rbi,factual,who_applies,30,2,True,required before submission
+16,eval,"rbi__Reserve Bank of India (Lending Against Gold and Silver Collateral) Directions, 2025 RBI notifications.txt",rbi,factual,purpose,35,2,True,required before submission
+17,eval,"rbi__Reserve Bank of India (Lending Against Gold and Silver Collateral) Directions, 2025 RBI notifications.txt",rbi,comparative,distinction,36,2,True,required before submission
+18,train,"rbi__Reserve Bank of India (Lending Against Gold and Silver Collateral) Directions, 2025 RBI notifications.txt",rbi,procedural,steps,39,2,True,required before submission
+19,train,"rbi__Reserve Bank of India (Lending Against Gold and Silver Collateral) Directions, 2025 RBI notifications.txt",rbi,factual,when_applies,39,2,True,required before submission
+20,train,rbi__157MD.txt,rbi,factual,purpose,33,2,True,required before submission
+21,train,rbi__156MD.txt,rbi,procedural,how_to,38,2,True,required before submission
+22,train,rbi__155MD.txt,rbi,factual,direct_definition,35,2,True,required before submission
+23,train,rbi__154MD.txt,rbi,comparative,compare,32,2,True,required before submission
+24,train,bis__201301-standards-basel-iii-liquidity-coverage-ratio-and-liquidity-risk-monitorin.txt,bis,factual,purpose,39,2,True,required before submission
+25,eval,bis__201301-standards-basel-iii-liquidity-coverage-ratio-and-liquidity-risk-monitorin.txt,bis,procedural,how_to,38,2,True,required before submission
+26,train,bis__201410-standards-basel-iii-net-stable-funding-ratio.txt,bis,factual,direct_definition,37,2,True,required before submission
+27,train,bis__201410-standards-basel-iii-net-stable-funding-ratio.txt,bis,comparative,distinction,36,2,True,required before submission
+28,train,bis__201401-standards-basel-iii-leverage-ratio-framework-and-disclosure-requirements.txt,bis,factual,direct_definition,38,2,True,required before submission
+29,eval,bis__201401-standards-basel-iii-leverage-ratio-framework-and-disclosure-requirements.txt,bis,factual,why,34,2,True,required before submission
+30,train,bis__201712-standards-basel-iii-finalising-post-crisis-reforms.txt,bis,comparative,compare,36,2,True,required before submission
+31,train,bis__d424-hlsummary.txt,bis,factual,what_scope,37,2,True,required before submission
+32,train,bis__201410-standards-basel-iii-net-stable-funding-ratio.txt,bis,procedural,explain_process,36,2,True,required before submission
+33,train,bis__201301-standards-basel-iii-liquidity-coverage-ratio-and-liquidity-risk-monitorin.txt,bis,comparative,compare,35,2,True,required before submission
+34,train,irdai__2-IRDAI-Regulatory-Sandbox-Regulations-2025-E.txt,irdai,factual,when_applies,33,2,True,required before submission
+35,train,irdai__2-IRDAI-Regulatory-Sandbox-Regulations-2025-E.txt,irdai,procedural,timeline,33,2,True,required before submission
+36,train,irdai__2-IRDAI-Regulatory-Sandbox-Regulations-2025-E.txt,irdai,factual,purpose,33,2,True,required before submission
+37,train,irdai__635_2026_04_06_-_Annexure_A_-_IRDAI_Cyber_Security_Guidelines.txt,irdai,procedural,how_to,38,2,True,required before submission
+38,train,irdai__635_2026_04_06_-_Annexure_A_-_IRDAI_Cyber_Security_Guidelines.txt,irdai,comparative,distinction,37,2,True,required before submission
+39,eval,irdai__IRDAI--Registration--capital-structure--transfer-of-shares-and-amal-gamation-of-insurers--Regulations--2024-E.txt,irdai,factual,what_scope,35,2,True,required before submission
+40,train,irdai__IRDAI--Registration--capital-structure--transfer-of-shares-and-amal-gamation-of-insurers--Regulations--2024-E.txt,irdai,procedural,steps,40,2,True,required before submission
+41,train,fatf__fatf-recommendations-2012.txt,fatf,factual,purpose,38,2,True,required before submission
+42,train,fatf__fatf-recommendations-2012.txt,fatf,procedural,how_to,40,2,True,required before submission
+43,eval,fatf__fatf-recommendations-2012.txt,fatf,comparative,compare,38,2,True,required before submission
+44,train,fatf__fatf-recommendations-2012.txt,fatf,factual,what_scope,37,2,True,required before submission
+45,train,fatf__fatf-recommendations-2012.txt,fatf,comparative,distinction,36,2,True,required before submission
+46,train,sebi__1381311146097.txt,sebi,factual,what_scope,45,2,True,required before submission
+47,train,sebi__1381311146097.txt,sebi,procedural,steps,39,2,True,required before submission
+48,train,sebi__1381311146097.txt,sebi,comparative,distinction,39,2,True,required before submission
+49,eval,sebi__1381311146097.txt,sebi,factual,when_applies,40,2,True,required before submission
+50,train,sebi__1381311146097.txt,sebi,procedural,how_to,40,2,True,required before submission
