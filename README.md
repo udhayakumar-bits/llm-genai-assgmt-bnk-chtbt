@@ -2,6 +2,8 @@
 
 This repository contains the assignment brief and working files for **Assignment 1A: Building and Fine-Tuning a Domain-Specific LLM**. The assignment has two parts:
 
+For the JL clone workflow, launch Jupyter from the cloned repository root. The notebooks use the repository-relative data folder `step1 & 2/regcomp_llm/`.
+
 - **Part A — Continual Pre-Training (CPT), 10 marks:** collect and clean a domain corpus, tokenize and pack it, inspect and train a base model, then evaluate domain perplexity and general-knowledge retention.
 - **Part B — QLoRA Instruction Fine-Tuning, 5 marks:** create an instruction dataset, fine-tune an adapter, and evaluate its domain responses.
 
@@ -13,9 +15,9 @@ The shared domain corpus in this workspace is financial and regulatory material 
 |---|---|---|
 | Part A, Step 1 — PDF extraction and cleaning | Complete | Notebook, cleaned corpus, manifest, cleaning funnel, and extraction/removal reports are under `step1 & 2/`. |
 | Part A, Step 2 — tokenization and packing | Complete | Notebook, packed Parquet files, and token/packing reports are under `step1 & 2/regcomp_llm/`. |
-| Part A, Step 3 — model inspection and base inference | In progress / pending files | A `step 3,4,5/` folder exists, but it contained no files when this README was prepared. Step 3 should report architecture, parameter count, head/vocabulary check, and three saved baseline prompts/outputs. |
-| Part A, Step 4 — CPT training and loss analysis | Pending | Requires Steps 1–3; save the final CPT model and tokenizer for Part B. |
-| Part A, Step 5 — perplexity and forgetting evaluation | Pending | Requires the base and CPT models plus the held-out eval data. |
+| Part A, Step 3 — model inspection and base inference | Notebook present; outputs need a JL run | `step 3,4,5/Steps3_4_5_CPT_Training_Evaluation.ipynb` contains the Step 3 code. Re-run it against the checked-in Step 2 data and save the reports and baseline outputs. |
+| Part A, Step 4 — CPT training and loss analysis | Pending run evidence/checkpoint | The training code is present, but the uploaded notebook has no saved training results or CPT checkpoint. Save the final CPT model and tokenizer for Part B. |
+| Part A, Step 5 — perplexity and forgetting evaluation | Pending run evidence | Requires the CPT checkpoint and held-out eval data; save the comparisons and completed qualitative verdicts. |
 | Part B1 — instruction dataset | Draft created and QC checked | 50 examples, 40 train / 10 eval, from 18 cleaned documents representing 1,299 PDF pages. Review and revise the AI-assisted drafts before submission. See `part b/README.md`. |
 | Part B2 — QLoRA fine-tuning | Setup prepared; training pending | `part b/train_qlora.py` is configured for Adapter B and needs the Step 4 CPT checkpoint and a CUDA runtime. |
 | Part B3 — adapter evaluation | Pending | Requires the trained adapter and the same three domain prompts used for Step 3 baseline inference. |
@@ -38,7 +40,7 @@ The assignment screenshot lists a submission deadline of **19 December 2026, 11:
 │       ├── domain_corpus/                   # 54 cleaned text documents
 │       ├── packed/                          # Train/eval Parquet and packing metadata
 │       └── reports/                         # Cleaning and tokenization reports
-├── step 3,4,5/                              # Reserved for the remaining Part A work
+├── step 3,4,5/                              # Step 3–5 notebook
 └── part b/
     ├── README.md                            # Detailed Part B notes and dependencies
     ├── instruction_dataset.jsonl            # Combined 50-row B1 dataset
